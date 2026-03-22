@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores de Amor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Para Ti Azi el amor de mi vida 🤍</p>
+            <h1>Flores de Amor</h1>
+            <p>Haz clic en cada flor para recibir un mensaje especial ✨</p>
+        </div>
+
+        <div class="flowers-container" id="flowersContainer">
+            <!-- Las flores se generarán con JavaScript -->
+        </div>
+
+        <div class="message-display" id="messageDisplay">
+            <div class="message-content">
+                <p id="messageLine"></p>
+                <button class="close-btn" onclick="closeMessage()">✕</button>
+            </div>
+        </div>
+
+        <div class="button-container">
+            <button class="reset-btn" onclick="resetFlowers()">🔄 Reiniciar</button>
+        </div>
+
+        <footer class="footer">
+            <p>Hecho por neizan con todo el amor del mundo 💕</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

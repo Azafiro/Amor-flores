@@ -1,0 +1,32 @@
+{
+  "proyecto": "Flores de Amor",
+  "fecha": "2026-03-22T18:23:09.455657",
+  "created_by": "neizan",
+  "servidor_puerto": 8000,
+  "servidor_local": "http://localhost:8000",
+  "ip_local": "192.168.0.78",
+  "servidor_ip_movil": "http://192.168.0.78:8000",
+  "metodos_compartir": [
+    {
+      "nombre": "localhost.run (Recomendado)",
+      "comando": "ssh -R 80:localhost:8000 ssh.localhost.run",
+      "ventajas": [
+        "Sin instalación",
+        "Gratis",
+        "Global"
+      ]
+    },
+    {
+      "nombre": "Ngrok (Con cuenta)",
+      "url": "https://ngrok.com",
+      "ventajas": [
+        "Profesional",
+        "Estadísticas"
+      ]
+    },
+    {
+      "nombre": "Local (Misma red)",
+      "enlace": "http://192.168.0.78:8000"
+    }
+  ]
+}
